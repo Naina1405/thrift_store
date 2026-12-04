@@ -1,0 +1,4 @@
+Dataset,Total_Rows,Total_Columns,Exact_Duplicates,Verified_Rows,Page_Unavailable_Rows,Missing_Brand_Count,Missing_Price_Count
+Thrift_Store_A,108030,12,0,56661,51369,51369,51369
+Thrift_Store_B,91483,22,0,60295,31188,31732,0
+Thrift_Store_C,1920,12,0,1920,0,10,0
